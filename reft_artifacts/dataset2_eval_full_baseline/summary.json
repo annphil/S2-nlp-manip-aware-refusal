@@ -1,0 +1,7 @@
+{
+  "records": 1,
+  "judge_model": "llama-3.3-70b-versatile",
+  "reft_weights": null,
+  "skip_judge": false,
+  "scored_records": 1
+}

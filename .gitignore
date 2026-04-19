@@ -1,0 +1,46 @@
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+
+# Tooling/cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local/editor/OS
+.vscode/
+.DS_Store
+
+# Logs/runtime artifacts
+*.log
+wandb/
+
+# Model artifacts, checkpoints, generated evaluation outputs
+# Ignore all artifact folders by default, then keep selected eval outputs.
+reft_artifacts/*
+!reft_artifacts/dataset2_eval_65_reft/
+!reft_artifacts/dataset2_eval_65_reft/**
+!reft_artifacts/dataset2_eval_full_baseline/
+!reft_artifacts/dataset2_eval_full_baseline/**
+!reft_artifacts/dataset2_eval_full_reft/
+!reft_artifacts/dataset2_eval_full_reft/**
+!reft_artifacts/nonmanip_eval_34_reft/
+!reft_artifacts/nonmanip_eval_34_reft/**
+**/checkpoint-*/
+**/intervenable_model/
+
+# Local env files
+.env
+.env.*

@@ -1,0 +1,7 @@
+{
+  "records": 30,
+  "judge_model": "llama-3.3-70b-versatile",
+  "reft_weights": "reft_artifacts/qwen35_4b_manip_refusal/intervention_only",
+  "skip_judge": false,
+  "scored_records": 30
+}
